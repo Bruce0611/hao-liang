@@ -1,0 +1,83 @@
+/* ============================================================
+   variables.css — CSS Custom Properties
+   好糧 低脂x纖食x手作
+   ============================================================ */
+
+:root {
+  /* ── Brand Colors ── */
+  --color-primary:       #2E7D52;   /* Forest green — health, trust */
+  --color-primary-dark:  #1B5E3B;
+  --color-primary-light: #4CAF73;
+  --color-secondary:     #F5A623;   /* Warm gold — appetite, energy */
+  --color-secondary-dark:#D4891A;
+  --color-accent:        #E8F5EE;   /* Mint tint — clean background */
+
+  /* ── Neutrals ── */
+  --color-text:          #1A1A1A;
+  --color-text-muted:    #6B7280;
+  --color-text-light:    #9CA3AF;
+  --color-bg:            #FAFAF8;
+  --color-bg-alt:        #F3F7F4;
+  --color-white:         #FFFFFF;
+  --color-border:        #E5E7EB;
+  --color-border-light:  #F0F0EE;
+
+  /* ── Typography ── */
+  --font-heading: 'Noto Serif TC', 'Georgia', serif;
+  --font-body:    'Noto Sans TC', 'Helvetica Neue', sans-serif;
+
+  --font-size-xs:   0.75rem;    /*  12px */
+  --font-size-sm:   0.875rem;   /*  14px */
+  --font-size-base: 1rem;       /*  16px */
+  --font-size-lg:   1.125rem;   /*  18px */
+  --font-size-xl:   1.25rem;    /*  20px */
+  --font-size-2xl:  1.5rem;     /*  24px */
+  --font-size-3xl:  1.875rem;   /*  30px */
+  --font-size-4xl:  2.25rem;    /*  36px */
+  --font-size-5xl:  3rem;       /*  48px */
+  --font-size-6xl:  3.75rem;    /*  60px */
+
+  --line-height-tight:  1.2;
+  --line-height-snug:   1.4;
+  --line-height-base:   1.6;
+  --line-height-relaxed:1.8;
+
+  /* ── Spacing (8px grid) ── */
+  --spacing-1:  4px;
+  --spacing-2:  8px;
+  --spacing-3:  12px;
+  --spacing-4:  16px;
+  --spacing-5:  20px;
+  --spacing-6:  24px;
+  --spacing-8:  32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+  --spacing-24: 96px;
+
+  /* ── Layout ── */
+  --max-width:    1200px;
+  --nav-height:   68px;
+  --gutter:       24px;
+
+  /* ── Border Radius ── */
+  --radius-sm:   4px;
+  --radius:      8px;
+  --radius-md:   12px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-xs:   0 1px 2px rgba(0,0,0,0.06);
+  --shadow-sm:   0 1px 4px rgba(0,0,0,0.08);
+  --shadow-card: 0 2px 16px rgba(0,0,0,0.08);
+  --shadow-hover:0 8px 32px rgba(0,0,0,0.12);
+  --shadow-nav:  0 2px 24px rgba(0,0,0,0.08);
+
+  /* ── Transitions ── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+}

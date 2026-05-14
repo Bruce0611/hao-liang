@@ -1,0 +1,188 @@
+/* ============================================================
+   responsive.css — Mobile-first Media Queries
+   好糧 低脂x纖食x手作
+   Breakpoints: 480 / 768 / 1024 / 1440
+   ============================================================ */
+
+/* ── 480px+ (Large mobile) ── */
+@media (min-width: 480px) {
+  .hero__title {
+    font-size: var(--font-size-6xl);
+  }
+
+  .hero__title-sub {
+    font-size: var(--font-size-3xl);
+  }
+
+  .menu__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .features__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about__stats {
+    flex-wrap: nowrap;
+  }
+}
+
+/* ── 768px+ (Tablet) ── */
+@media (min-width: 768px) {
+  :root {
+    --gutter: 32px;
+  }
+
+  .section {
+    padding-block: var(--spacing-20);
+  }
+
+  .section__title {
+    font-size: var(--font-size-4xl);
+  }
+
+  /* Nav — switch to horizontal desktop menu */
+  .nav__toggle {
+    display: none;
+  }
+
+  .nav__menu {
+    display: flex !important;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    background: none;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+    gap: var(--spacing-1);
+  }
+
+  .nav__link {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-2) var(--spacing-3);
+  }
+
+  /* Hero */
+  .hero__content {
+    max-width: 680px;
+  }
+
+  /* About */
+  .about__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-16);
+  }
+
+  /* Menu */
+  .menu__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-8);
+  }
+
+  /* Features */
+  .features__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Testimonials */
+  .testimonials__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Contact */
+  .contact__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Footer */
+  .footer__grid {
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--spacing-12);
+  }
+
+  /* Map */
+  .map-placeholder {
+    min-height: 400px;
+  }
+}
+
+/* ── 1024px+ (Desktop) ── */
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 40px;
+    --nav-height: 72px;
+  }
+
+  .section {
+    padding-block: var(--spacing-24);
+  }
+
+  /* Menu 3-col on desktop */
+  .menu__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Nav links spacing */
+  .nav__link {
+    font-size: var(--font-size-base);
+  }
+
+  /* Hero title larger */
+  .hero__title {
+    font-size: 4.5rem;
+  }
+
+  .hero__title-sub {
+    font-size: var(--font-size-4xl);
+  }
+
+  .hero__desc {
+    font-size: var(--font-size-xl);
+  }
+
+  /* Feature cards min-height for alignment */
+  .feature-card {
+    min-height: 220px;
+  }
+
+  /* About text */
+  .about__text p {
+    font-size: var(--font-size-lg);
+  }
+}
+
+/* ── 1440px+ (Wide) ── */
+@media (min-width: 1440px) {
+  :root {
+    --gutter: 48px;
+  }
+
+  .hero__title {
+    font-size: 5rem;
+  }
+
+  .section__title {
+    font-size: var(--font-size-5xl);
+  }
+}
+
+/* ── Print ── */
+@media print {
+  .nav,
+  .hero__scroll-hint,
+  .btn--primary,
+  .btn--outline {
+    display: none;
+  }
+
+  body {
+    font-size: 12pt;
+    color: #000;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+}

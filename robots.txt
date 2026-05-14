@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hao-liang.tw/sitemap.xml
+
+# Block admin/private paths (none currently, reserved for future)
+Disallow: /admin/
+Disallow: /private/
